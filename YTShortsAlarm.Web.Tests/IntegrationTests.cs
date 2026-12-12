@@ -61,17 +61,19 @@ public class IntegrationTests
     }
 
     [Fact]
-    public async Task GetHomePage_ListsVoiceCommandsAndGeminiPreviewRequirements()
+    public async Task GetHomePage_DescribesGeminiVoiceCommandsAsComingSoon()
     {
         using var factory = CreateFactory();
         var client = factory.CreateClient();
 
         var html = await client.GetStringAsync("/");
 
+        Assert.Contains("Gemini voice commands are coming soon", html);
+        Assert.Contains("<p>Gemini support is coming soon.", html);
+        Assert.Contains("\"text\": \"Gemini support is coming soon.", html);
         Assert.Contains("Set a 3 p.m. alarm in Shorts Alarm", html);
         Assert.Contains("Set a 10-minute timer in Shorts Alarm", html);
         Assert.Contains("Android 16 or later", html);
-        Assert.Contains("<strong>@Shorts Alarm</strong>", html);
     }
 
     [Fact]
