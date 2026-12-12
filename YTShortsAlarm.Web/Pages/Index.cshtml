@@ -273,8 +273,8 @@
             <div class="col-md-6 col-lg-4">
                 <div class="feature-card">
                     <div class="feature-icon" aria-hidden="true"><i class="lucide-alarm-clock-check"></i></div>
-                    <h5 class="fw-bold">Default Alarm App</h5>
-                    <p class="text-muted-brand mb-0">Set YT Shorts Alarm as your default Android alarm handler — setting alarms from the clock app or Google Assistant launches directly into the app.</p>
+                    <h5 class="fw-bold">Alarms and Timers by Voice</h5>
+                    <p class="text-muted-brand mb-0">In the Gemini preview, try saying “Set a 3 p.m. alarm in Shorts Alarm” or “Set a 10-minute timer in Shorts Alarm.” <a href="#gemini-voice-commands">See requirements</a>.</p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4">
@@ -639,14 +639,21 @@
                 </div>
             </div>
 
-            <div class="accordion-item">
+            <div class="accordion-item" id="gemini-voice-commands">
                 <h3 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq14" aria-expanded="false" aria-controls="faq14">
-                        Can I set this as my default alarm app?
+                        How do I set an alarm or timer by voice?
                     </button>
                 </h3>
                 <div id="faq14" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                    <div class="accordion-body">Yes. YT Shorts Alarm registers as an Android alarm handler, so when you set an alarm from the clock app or Google Assistant, it opens directly in YT Shorts Alarm.</div>
+                    <div class="accordion-body">
+                        <p>Voice commands require Android 16 or later and access to the Shorts Alarm connected app in the Gemini preview. Open Gemini and say either command.</p>
+                        <ul>
+                            <li>“Set a 3 p.m. alarm in Shorts Alarm.”</li>
+                            <li>“Set a 10-minute timer in Shorts Alarm.”</li>
+                        </ul>
+                        <p class="mb-0">You can also select <strong>@@Shorts Alarm</strong> in Gemini and type your request. For a request that leaves out the app name, Gemini may use your phone’s clock.</p>
+                    </div>
                 </div>
             </div>
 
@@ -851,10 +858,10 @@
             },
             {
                 "@@type": "Question",
-                "name": "Can I set this as my default alarm app?",
+                "name": "How do I set an alarm or timer by voice?",
                 "acceptedAnswer": {
                     "@@type": "Answer",
-                    "text": "Yes. YT Shorts Alarm registers as an Android alarm handler, so when you set an alarm from the clock app or Google Assistant, it opens directly in YT Shorts Alarm."
+                    "text": "Voice commands require Android 16 or later and access to the Shorts Alarm connected app in the Gemini preview. Open Gemini and say ‘Set a 3 p.m. alarm in Shorts Alarm’ or ‘Set a 10-minute timer in Shorts Alarm.’ You can also select @@Shorts Alarm in Gemini and type your request. For a request that leaves out the app name, Gemini may use your phone’s clock."
                 }
             },
             {

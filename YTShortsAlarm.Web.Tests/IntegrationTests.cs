@@ -61,6 +61,20 @@ public class IntegrationTests
     }
 
     [Fact]
+    public async Task GetHomePage_ListsVoiceCommandsAndGeminiPreviewRequirements()
+    {
+        using var factory = CreateFactory();
+        var client = factory.CreateClient();
+
+        var html = await client.GetStringAsync("/");
+
+        Assert.Contains("Set a 3 p.m. alarm in Shorts Alarm", html);
+        Assert.Contains("Set a 10-minute timer in Shorts Alarm", html);
+        Assert.Contains("Android 16 or later", html);
+        Assert.Contains("<strong>@Shorts Alarm</strong>", html);
+    }
+
+    [Fact]
     public async Task GetPrivacyPage_ReturnsSuccess()
     {
         using var factory = CreateFactory();
