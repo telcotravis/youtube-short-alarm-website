@@ -6,7 +6,8 @@ $subscriptionRoot = Split-Path -Parent $PSScriptRoot
 $siteRoot = Join-Path $subscriptionRoot 'ytshortsalarm.kardsen.com'
 $stateRoot = Join-Path $subscriptionRoot 'ytshortsalarm-deploy-state'
 $project = Join-Path $PSScriptRoot 'YTShortsAlarm.Web\YTShortsAlarm.Web.csproj'
-$dotnet = Join-Path $env:ProgramFiles 'dotnet\dotnet.exe'
+# The Plesk action can launch 32-bit PowerShell even though the SDK is 64-bit.
+$dotnet = Join-Path $env:ProgramW6432 'dotnet\dotnet.exe'
 $offline = Join-Path $siteRoot 'app_offline.htm'
 $manifest = Join-Path $stateRoot 'published-files.json'
 
